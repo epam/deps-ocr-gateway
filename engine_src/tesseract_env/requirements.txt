@@ -14,7 +14,7 @@ h11==0.16.0
 httpcore==1.0.9
 httptools==0.6.4
 httpx==0.25.2
-idna==3.11
+idna==3.15
 numpy==1.26.4
 opencv-contrib-python-headless==4.8.1.78
 packaging==26.0
